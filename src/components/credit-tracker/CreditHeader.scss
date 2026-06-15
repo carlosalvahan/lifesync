@@ -1,0 +1,35 @@
+@import '../../styles/Variables.scss';
+
+.credit-header-container {
+    flex: 0 0 15rem;
+    display: flex;
+    flex-direction: column;
+    .credit-header-main {
+        flex: 1;
+        background-color: $lifesync-yellow;
+        display: flex;
+        .credit-title {
+            flex: 1;
+        }
+        .credit-button {
+            flex: 0 0 5rem;
+        }
+    }
+    .credit-header-offset {
+        flex: 1;
+        .credit-utilization-container {
+            position: relative;
+            top: -1.5rem;
+            display: flex;
+            justify-content: center;
+            .credit-utilization-content {
+                width: 80%;
+                height: 8rem;
+                background-color: $lifesync-white;
+                border: 1px solid white;
+                border-radius: 1rem;
+                box-shadow: 2px 2px 5px #616161;;
+            }
+        }
+    }
+}

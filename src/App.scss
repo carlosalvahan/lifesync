@@ -1,0 +1,16 @@
+@import './index.scss';
+
+.main-container {
+  display: flex;
+  height: 100dvh;
+  height: 100vh;
+  flex-direction: column;
+  .main-content {
+    flex: 1 1 auto;
+    display: flex;
+    min-height: 0;
+  }
+  .main-footer {
+    flex: 0 0 7rem;
+  }
+}
